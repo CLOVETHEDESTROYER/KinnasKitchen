@@ -16,13 +16,13 @@ export default function FindUs() {
       <Breadcrumbs items={[{ name: 'Find us', path: '/find-us' }]} />
       <section className="page-intro">
         <p className="eyebrow">LAO ROOTS. NEW MEXICO MADE.</p>
-        <h1>A little Kinna’s,<br /><em>closer to home.</em></h1>
-        <p>Looking for our Lao chile pastes, vegan sauces, or mango salsa in New Mexico? Find us through select retail partners in Albuquerque and around the state.</p>
+        <h1>Find Kinna’s<br /><em>in New Mexico.</em></h1>
+        <p>Find our chile pastes, sauces, and mango salsa at these New Mexico shops.</p>
       </section>
       <p className="stockist-intro">Availability can change. Contact the retailer before making a trip, or ask us where to find your favorite jar.</p>
       <div className="stockist-grid">
         <section>
-          <p className="stockist-tagline">Good flavor. Local shelves.</p>
+          <p className="stockist-tagline">SHOP LOCALLY</p>
           <h2>Albuquerque</h2>
           <ul>
             <li className="stockist-salsa-saint">
@@ -34,7 +34,7 @@ export default function FindUs() {
           </ul>
         </section>
         <section>
-          <p className="stockist-tagline">Your neighborhood pantry stop.</p>
+          <p className="stockist-tagline">MORE PLACES TO FIND US</p>
           <h2>Around New Mexico</h2>
           <ul>
             <li className="stockist-kellers"><img src="/assets/retailers/kellers.png" alt="Keller’s Farm Stores" /></li>
@@ -50,8 +50,8 @@ export default function FindUs() {
       </aside>
       <section className="local-order">
         <h2>Bring a taste of our kitchen<br /><em>to your table.</em></h2>
-        <p>Explore the full pantry and find your favorite flavor.</p>
-        <a className="button primary" href="/shop">Shop the pantry <span>↗</span></a>
+        <p>Choose your products and heat levels in our online shop.</p>
+        <a className="button primary" href="/shop">Shop all products <span>↗</span></a>
       </section>
     </PageShell>
   );
