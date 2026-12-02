@@ -16,7 +16,7 @@ export default function FindUs() {
       <Breadcrumbs items={[{ name: 'Find us', path: '/find-us' }]} />
       <section className="page-intro">
         <p className="eyebrow">LAO ROOTS. NEW MEXICO MADE.</p>
-        <h1>A little Kinna’s,<br /><em>closer to home.</em></h1>
+        <h1>Find Kinna’s<br /><em>in New Mexico.</em></h1>
         <p>Find our chile pastes, sauces, and mango salsa at these New Mexico shops.</p>
       </section>
       <p className="stockist-intro">Availability can change. Contact the retailer before making a trip, or ask us where to find your favorite jar.</p>
@@ -51,7 +51,7 @@ export default function FindUs() {
       <section className="local-order">
         <h2>Bring a taste of our kitchen<br /><em>to your table.</em></h2>
         <p>Choose your products and heat levels in our online shop.</p>
-        <a className="button primary" href="/shop">Shop the pantry <span>↗</span></a>
+        <a className="button primary" href="/shop">Shop all products <span>↗</span></a>
       </section>
     </PageShell>
   );
