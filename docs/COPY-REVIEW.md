@@ -51,3 +51,8 @@ Use the saved November 18–19 Keyword Planner research in `../../internal/Kinna
 Next priorities: obtain Search Console access and confirm indexed pages after publishing; confirm retailer branch addresses and market dates for the local page; seek links from those retailers and market listings; publish owner-tested serving recipes with product links. Verify eligibility before setting up a Google Business Profile. Do not invent a public storefront, testimonials, organic certification or nationwide shipping coverage.
 
 Reference: [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), reviewed December 2, 2026. Natural, descriptive headings and useful product information support relevance; no ranking gains are promised.
+
+
+## Owner direction, December 9, 2026
+
+Restore the family story, mission, vision and story dialog to the production version at the owner’s request. The shorter story and values text described above are superseded and must not ship. Approved headings: “Family recipes. Ready for your table.” for products and “Simple meals. A little Lao flavor.” for recipes. The owner authorized merging and publishing these changes.
